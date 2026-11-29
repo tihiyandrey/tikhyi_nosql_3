@@ -1,0 +1,94 @@
+0 rows
+ready to start consuming query after 39885 ms, results consumed after another 0 ms
+Set 50000 properties
++--------------------------------------+
+| coRatedEdges | minWeight | maxWeight |
++--------------------------------------+
+| 50000        | 157       | 1960      |
++--------------------------------------+
+
+1 row
+ready to start consuming query after 4 ms, results consumed after another 16 ms
++----------------------------------------------+
+| graphName    | nodeCount | relationshipCount |
++----------------------------------------------+
+| "movieGraph" | 3883      | 100000            |
++----------------------------------------------+
+
+1 row
+ready to start consuming query after 2 ms, results consumed after another 85 ms
++----------------+
+| requiredMemory |
++----------------+
+| "92 KiB"       |
++----------------+
+
+1 row
+ready to start consuming query after 1 ms, results consumed after another 3 ms
++-----------------------------------------------------+
+| nodePropertiesWritten | ranIterations | didConverge |
++-----------------------------------------------------+
+| 3883                  | 88            | TRUE        |
++-----------------------------------------------------+
+
+1 row
+ready to start consuming query after 16 ms, results consumed after another 175 ms
++--------------------------------------------------------------------------------------------------------------+
+| title                                            | year | pagerank | numRatings | popularityRank | avgRating |
++--------------------------------------------------------------------------------------------------------------+
+| "American Beauty"                                | 1999 | 9.976    | 3428       | 1              | 4.32      |
+| "Star Wars: Episode IV - A New Hope"             | 1977 | 9.389    | 2991       | 2              | 4.45      |
+| "Star Wars: Episode V - The Empire Strikes Back" | 1980 | 9.362    | 2990       | 3              | 4.29      |
+| "Raiders of the Lost Ark"                        | 1981 | 8.209    | 2514       | 12             | 4.48      |
+| "Fargo"                                          | 1996 | 7.299    | 2513       | 13             | 4.25      |
+| "Silence of the Lambs, The"                      | 1991 | 6.993    | 2578       | 10             | 4.35      |
+| "Godfather, The"                                 | 1972 | 6.575    | 2223       | 25             | 4.52      |
+| "Matrix, The"                                    | 1999 | 6.524    | 2590       | 8              | 4.32      |
+| "Shawshank Redemption, The"                      | 1994 | 6.52     | 2227       | 24             | 4.55      |
+| "Sixth Sense, The"                               | 1999 | 6.487    | 2459       | 14             | 4.41      |
++--------------------------------------------------------------------------------------------------------------+
+
+10 rows
+ready to start consuming query after 2 ms, results consumed after another 5 ms
++-----------------------------------------+
+| moviesInGraph | top50Overlap | spearman |
++-----------------------------------------+
+| 794           | 40           | 0.876    |
++-----------------------------------------+
+
+1 row
+ready to start consuming query after 56 ms, results consumed after another 11 ms
++---------------------------------------------------------------------------------------------------------------------------+
+| title                                                                  | year | prRank | popRank | numRatings | avgRating |
++---------------------------------------------------------------------------------------------------------------------------+
+| "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb" | 1963 | 50     | 91      | 1367       | 4.45      |
+| "Graduate, The"                                                        | 1967 | 61     | 114     | 1261       | 4.25      |
+| "North by Northwest"                                                   | 1959 | 62     | 106     | 1315       | 4.38      |
+| "Fish Called Wanda, A"                                                 | 1988 | 65     | 105     | 1326       | 3.97      |
+| "Young Frankenstein"                                                   | 1974 | 66     | 133     | 1193       | 4.25      |
+| "Psycho"                                                               | 1960 | 67     | 113     | 1263       | 4.22      |
+| "Apocalypse Now"                                                       | 1979 | 71     | 137     | 1176       | 4.24      |
+| "Chinatown"                                                            | 1974 | 72     | 134     | 1185       | 4.34      |
+| "Reservoir Dogs"                                                       | 1992 | 75     | 115     | 1259       | 4.14      |
+| "Full Metal Jacket"                                                    | 1987 | 76     | 117     | 1254       | 4.11      |
++---------------------------------------------------------------------------------------------------------------------------+
+
+10 rows
+ready to start consuming query after 47 ms, results consumed after another 8 ms
++------------------------------------------------------------------------------------------------+
+| title                                       | year | popRank | prRank | numRatings | avgRating |
++------------------------------------------------------------------------------------------------+
+| "Star Wars: Episode I - The Phantom Menace" | 1999 | 22      | 103    | 2250       | 3.41      |
+| "Independence Day (ID4)"                    | 1996 | 42      | 113    | 1730       | 3.51      |
+| "Galaxy Quest"                              | 1999 | 43      | 95     | 1728       | 3.77      |
+| "Abyss, The"                                | 1989 | 47      | 105    | 1715       | 3.68      |
+| "Speed"                                     | 1994 | 55      | 99     | 1650       | 3.57      |
+| "Titanic"                                   | 1997 | 62      | 155    | 1546       | 3.58      |
+| "Mission: Impossible"                       | 1996 | 64      | 165    | 1527       | 3.43      |
+| "X-Men"                                     | 2000 | 67      | 124    | 1511       | 3.82      |
+| "Beetlejuice"                               | 1988 | 68      | 115    | 1495       | 3.57      |
+| "Edward Scissorhands"                       | 1990 | 70      | 128    | 1473       | 3.59      |
++------------------------------------------------------------------------------------------------+
+
+10 rows
+ready to start consuming query after 78 ms, results consumed after another 26 ms

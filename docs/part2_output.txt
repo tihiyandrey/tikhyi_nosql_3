@@ -1,0 +1,71 @@
+0 rows
+ready to start consuming query after 84 ms, results consumed after another 0 ms
+Added 1 constraints
+0 rows
+ready to start consuming query after 20 ms, results consumed after another 0 ms
+Added 1 constraints
+0 rows
+ready to start consuming query after 13 ms, results consumed after another 0 ms
+Added 1 constraints
+0 rows
+ready to start consuming query after 15 ms, results consumed after another 1 ms
+Added 1 indexes
+0 rows
+ready to start consuming query after 8 ms, results consumed after another 0 ms
+Added 1 indexes
+0 rows
+ready to start consuming query after 31 ms, results consumed after another 0 ms
+0 rows
+ready to start consuming query after 546 ms, results consumed after another 0 ms
+Added 6040 nodes, Set 24160 properties, Added 6040 labels
+0 rows
+ready to start consuming query after 527 ms, results consumed after another 0 ms
+Added 3901 nodes, Created 6408 relationships, Set 11667 properties, Added 3901 labels
++----------------------------------------------------------------------------------------+
+| batches | total   | timeTaken | committedOperations | failedOperations | errorMessages |
++----------------------------------------------------------------------------------------+
+| 101     | 1000209 | 19        | 1000209             | 0                | {}            |
++----------------------------------------------------------------------------------------+
+
+1 row
+ready to start consuming query after 64 ms, results consumed after another 19969 ms
++-------+
+| users |
++-------+
+| 6040  |
++-------+
+
+1 row
+ready to start consuming query after 24 ms, results consumed after another 1 ms
++--------+
+| movies |
++--------+
+| 3883   |
++--------+
+
+1 row
+ready to start consuming query after 10 ms, results consumed after another 0 ms
++--------+
+| genres |
++--------+
+| 18     |
++--------+
+
+1 row
+ready to start consuming query after 9 ms, results consumed after another 0 ms
++---------+
+| ratings |
++---------+
+| 1000209 |
++---------+
+
+1 row
+ready to start consuming query after 15 ms, results consumed after another 0 ms
++-----------+
+| has_genre |
++-----------+
+| 6408      |
++-----------+
+
+1 row
+ready to start consuming query after 10 ms, results consumed after another 0 ms

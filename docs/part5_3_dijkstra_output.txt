@@ -1,0 +1,57 @@
+0 rows
+ready to start consuming query after 88 ms, results consumed after another 0 ms
+Set 50000 properties
++---------------------------------------------+
+| graphName   | nodeCount | relationshipCount |
++---------------------------------------------+
+| "userGraph" | 6040      | 100000            |
++---------------------------------------------+
+
+1 row
+ready to start consuming query after 17 ms, results consumed after another 89 ms
++-----------------------------------------------------+
+| componentCount | largestComponent | medianComponent |
++-----------------------------------------------------+
+| 4824           | 1217             | 1               |
++-----------------------------------------------------+
+
+1 row
+ready to start consuming query after 15 ms, results consumed after another 23 ms
++------------------------------------------------------------------------------------------------------------------------+
+| source | target | intermediateWeighted | weightedPath         | totalCost | intermediateMinHops | minHopPath           |
++------------------------------------------------------------------------------------------------------------------------+
+| 19     | 97     | 2                    | [19, 4277, 4169, 97] | 0.017     | 2                   | [19, 4277, 4169, 97] |
++------------------------------------------------------------------------------------------------------------------------+
+
+1 row
+ready to start consuming query after 60 ms, results consumed after another 73 ms
++--------------------------------------------------------------------------+
+| source | srcComm | target | tgtComm | intermediate  | path               |
++--------------------------------------------------------------------------+
+| 1      | 0       | 2      | 1       | "немає шляху" | NULL               |
+| 4      | 3       | 94     | 93      | "немає шляху" | NULL               |
+| 4277   | 4276    | 1      | 0       | "немає шляху" | NULL               |
+| 4277   | 4276    | 19     | 4276    | "0"           | [4277, 19]         |
+| 19     | 4276    | 3610   | 3271    | "1"           | [19, 4277, 3610]   |
+| 3610   | 3271    | 5273   | 3840    | "1"           | [3610, 4277, 5273] |
+| 19     | 4276    | 5273   | 3840    | "1"           | [19, 4277, 5273]   |
++--------------------------------------------------------------------------+
+
+7 rows
+ready to start consuming query after 105 ms, results consumed after another 16 ms
++-----------------------------------------------------------------------------------------------------------+
+| pairs  | avgHops | diameter | distribution                                                                |
++-----------------------------------------------------------------------------------------------------------+
+| 739936 | 1.945   | 3        | [{count: 50000, item: 1}, {count: 680516, item: 2}, {count: 9420, item: 3}] |
++-----------------------------------------------------------------------------------------------------------+
+
+1 row
+ready to start consuming query after 20 ms, results consumed after another 635 ms
++-------------+
+| graphName   |
++-------------+
+| "userGraph" |
++-------------+
+
+1 row
+ready to start consuming query after 3 ms, results consumed after another 0 ms

@@ -1,0 +1,35 @@
++------------------------------------------------+
+| batches | total | timeTaken | failedOperations |
++------------------------------------------------+
+| 121     | 6040  | 321       | 0                |
++------------------------------------------------+
+
+1 row
+ready to start consuming query after 42 ms, results consumed after another 321651 ms
++----------------+
+| candidateEdges |
++----------------+
+| 87105          |
++----------------+
+
+1 row
+ready to start consuming query after 11 ms, results consumed after another 0 ms
+0 rows
+ready to start consuming query after 97 ms, results consumed after another 0 ms
+Deleted 37105 relationships
++--------------------------------------+
+| similarEdges | minWeight | maxWeight |
++--------------------------------------+
+| 50000        | 117       | 734       |
++--------------------------------------+
+
+1 row
+ready to start consuming query after 10 ms, results consumed after another 8 ms
++------------------+
+| usersWithSimilar |
++------------------+
+| 1217             |
++------------------+
+
+1 row
+ready to start consuming query after 10 ms, results consumed after another 2 ms

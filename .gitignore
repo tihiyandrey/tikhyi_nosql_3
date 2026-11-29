@@ -1,0 +1,11 @@
+raw/
+*.dat
+*.zip
+
+.venv/
+__pycache__/
+*.pyc
+
+.DS_Store
+.idea/
+.vscode/

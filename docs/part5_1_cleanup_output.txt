@@ -1,0 +1,11 @@
++--------------+
+| graphName    |
++--------------+
+| "movieGraph" |
++--------------+
+
+1 row
+ready to start consuming query after 1 ms, results consumed after another 2 ms
+0 rows
+ready to start consuming query after 115 ms, results consumed after another 0 ms
+Deleted 50000 relationships

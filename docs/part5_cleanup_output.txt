@@ -1,0 +1,14 @@
++------------+
+| unlabelled |
++------------+
+| 1217       |
++------------+
+
+1 row
+ready to start consuming query after 15 ms, results consumed after another 5 ms
+0 rows
+ready to start consuming query after 55 ms, results consumed after another 0 ms
+Deleted 50000 relationships
+0 rows
+ready to start consuming query after 19 ms, results consumed after another 0 ms
+Set 6040 properties

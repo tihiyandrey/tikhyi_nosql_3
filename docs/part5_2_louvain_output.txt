@@ -1,0 +1,87 @@
++--------------------------------------------------+
+| graphName        | nodeCount | relationshipCount |
++--------------------------------------------------+
+| "userSimilarity" | 6040      | 100000            |
++--------------------------------------------------+
+
+1 row
+ready to start consuming query after 15 ms, results consumed after another 107 ms
++-----------------------------------------------------------------+
+| communityCount | modularity | ranLevels | nodePropertiesWritten |
++-----------------------------------------------------------------+
+| 4826           | 0.1586     | 1         | 6040                  |
++-----------------------------------------------------------------+
+
+1 row
+ready to start consuming query after 12 ms, results consumed after another 11441 ms
++--------------------------------------------------+
+| sizeBucket       | communities | users | minSize |
++--------------------------------------------------+
+| "1 (ізольовані)" | 4823        | 4823  | 1       |
+| "100–999"        | 3           | 1217  | 193     |
++--------------------------------------------------+
+
+2 rows
+ready to start consuming query after 37 ms, results consumed after another 2 ms
++---------------------------------------------------------------+
+| community | size | pctFemale | avgAgeCode | avgRatingsPerUser |
++---------------------------------------------------------------+
+| 4276      | 785  | 23.2      | 30.6       | 376.0             |
+| 3271      | 239  | 17.2      | 26.1       | 577.0             |
+| 3840      | 193  | 21.2      | 33.1       | 599.0             |
++---------------------------------------------------------------+
+
+3 rows
+ready to start consuming query after 1 ms, results consumed after another 14 ms
++----------------------------------------------------------------------------+
+| community | size | topByLift                                               |
++----------------------------------------------------------------------------+
+| 4276      | 785  | ["Documentary ×1.14", "Western ×1.09", "Drama ×1.06"]   |
+| 3271      | 239  | ["Children's ×1.26", "Action ×1.18", "Fantasy ×1.15"]   |
+| 3840      | 193  | ["Documentary ×1.81", "Film-Noir ×1.39", "Drama ×1.25"] |
++----------------------------------------------------------------------------+
+
+3 rows
+ready to start consuming query after 20 ms, results consumed after another 624 ms
++----------------------------------------------------+
+| community | size | topByShare                      |
++----------------------------------------------------+
+| 4276      | 785  | ["Drama", "Comedy", "Action"]   |
+| 3271      | 239  | ["Comedy", "Drama", "Action"]   |
+| 3840      | 193  | ["Drama", "Comedy", "Thriller"] |
++----------------------------------------------------+
+
+3 rows
+ready to start consuming query after 1 ms, results consumed after another 390 ms
++-----------------------------------------------------------------------------------------------------------------------+
+| community | size | signatureMovies                                                                                    |
++-----------------------------------------------------------------------------------------------------------------------+
+| 4276      | 785  | ["Star Wars: Episode V - The Empire Strikes Back (1980)", "Fargo (1996)", "Godfather, The (1972)"] |
+| 3271      | 239  | ["Die Hard (1988)", "Lethal Weapon (1987)", "Forrest Gump (1994)"]                                 |
+| 3840      | 193  | ["Citizen Kane (1941)", "Annie Hall (1977)", "Chinatown (1974)"]                                   |
++-----------------------------------------------------------------------------------------------------------------------+
+
+3 rows
+ready to start consuming query after 0 ms, results consumed after another 1222 ms
++-----------------------------------------------------+
+| title            | allUsers | c3271 | c3840 | c4276 |
++-----------------------------------------------------+
+| "Die Hard"       | 4.12     | 4.48  | 4.07  | 4.1   |
+| "Lethal Weapon"  | 3.89     | 4.31  | 3.68  | 3.79  |
+| "Citizen Kane"   | 4.39     | 4.18  | 4.66  | 4.41  |
+| "Annie Hall"     | 4.14     | 3.86  | 4.43  | 4.08  |
+| "Fargo"          | 4.25     | 4.34  | 4.68  | 4.34  |
+| "Godfather, The" | 4.52     | 4.67  | 4.77  | 4.63  |
++-----------------------------------------------------+
+
+6 rows
+ready to start consuming query after 37 ms, results consumed after another 25 ms
++--------------------------------------------+
+| pctFemale | avgAgeCode | avgRatingsPerUser |
++--------------------------------------------+
+| 28.3      | 30.6       | 166.0             |
++--------------------------------------------+
+
+1 row
+ready to start consuming query after 21 ms, results consumed after another 9 ms
+graphName "userSimilarity" (drop виконано)
